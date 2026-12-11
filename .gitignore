@@ -1,0 +1,13 @@
+#
+#  .gitignore
+#  DominoReleases
+#
+#  Created by Nahid Habibov on 11.12.26.
+#
+
+# macOS
+.DS_Store
+
+# Packages are attached to GitHub Releases, never committed
+*.apk
+*.aab
